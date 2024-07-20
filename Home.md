@@ -11,6 +11,8 @@
 [5. Setting 화면 구성, Menu 형식 변경 기능 구현](https://github.com/Nohinkyu/HomeBar-Order/wiki/5.-Setting-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1,-Menu-%ED%98%95%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)   
 
 [6. Order 화면 구현, 주문내역 실시간 업데이트 구현.](https://github.com/Nohinkyu/HomeBar-Order/wiki/6.-Order-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84,-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B5%AC%ED%98%84.)
+
+[7. 디버깅, 불편사항 개선](https://github.com/Nohinkyu/HomeBar-Order/wiki/7.--%EB%94%94%EB%B2%84%EA%B9%85,-%EB%B6%88%ED%8E%B8%EC%82%AC%ED%95%AD-%EA%B0%9C%EC%84%A0.)
     
 # **관련 문서**
 [1. Project](https://github.com/Nohinkyu/HomeBar-Order)    
