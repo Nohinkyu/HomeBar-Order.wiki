@@ -8,7 +8,9 @@
 
 [4. 간혈적으로 아무것도 없는 흰 바탕 화면으로 전환되는 현상 디버깅](https://github.com/Nohinkyu/HomeBar-Order/wiki/4.-%EA%B0%84%ED%98%88%EC%A0%81%EC%9C%BC%EB%A1%9C-%EC%95%84%EB%AC%B4%EA%B2%83%EB%8F%84-%EC%97%86%EB%8A%94-%ED%9D%B0-%EB%B0%94%ED%83%95-%ED%99%94%EB%A9%B4%EC%9C%BC%EB%A1%9C-%EC%A0%84%ED%99%98%EB%90%98%EB%8A%94-%ED%98%84%EC%83%81-%EB%94%94%EB%B2%84%EA%B9%85)    
     
-[5. Setting 화면 구성, Menu 형식 변경 기능 구현](https://github.com/Nohinkyu/HomeBar-Order/wiki/5.-Setting-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1,-Menu-%ED%98%95%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
+[5. Setting 화면 구성, Menu 형식 변경 기능 구현](https://github.com/Nohinkyu/HomeBar-Order/wiki/5.-Setting-%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1,-Menu-%ED%98%95%EC%8B%9D-%EB%B3%80%EA%B2%BD-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)   
+
+[6. Order 화면 구현, 주문내역 실시간 업데이트 구현.](https://github.com/Nohinkyu/HomeBar-Order/wiki/6.-Order-%ED%99%94%EB%A9%B4-%EA%B5%AC%ED%98%84,-%EC%A3%BC%EB%AC%B8%EB%82%B4%EC%97%AD-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EA%B5%AC%ED%98%84.)
     
 # **관련 문서**
 [1. Project](https://github.com/Nohinkyu/HomeBar-Order)    
